@@ -1,3 +1,33 @@
-h1 {
-    color: red;
+#card {
+    border-style: solid;
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-left: auto;
+    margin-right: auto;
+}
+#card img {
+    width: 300px;
+}
+#card button{
+    width: 70px;
+    padding: 4px;
+    border-radius: 5px;
+    margin-bottom: auto;
+    text-align: center;
+    background-color: aquamarine;
+}
+
+#navbar {
+    border-style: solid;
+    text-align: center;
+    background-color: green;
+    margin-bottom: 2%;
+    padding: 10px;
+    color: black;
+}
+#navbar a{
+    padding: 10px;
+    text-decoration: none;
 }
