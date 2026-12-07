@@ -1,15 +1,16 @@
 const users =[
-    {
-        "name":"John Doe",
-        "image":"john.png",
-        "gender":"Male"
-    },
-
-    {
-        "name":"Jane Doe",
-        "image":"jane.png",
-        "gender":"Female"
-    }
+     {
+    "id": 1,
+    "name": "jane",
+    "image": "jane.png",
+    "gender": "Female"
+  },
+  {
+    "id": 2,
+    "name": "john",
+    "image": "john.png",
+    "gender": "Male"
+  }
 ]
 var curid=0;
 
